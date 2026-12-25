@@ -9,3 +9,7 @@ I have run a web hosting and infrastructure business in Ho Chi Minh City since 2
 You can hire me through [Upwork](https://www.upwork.com/freelancers/~017a7b807e5f6690e8). My company site is [irontan.com](https://irontan.com).
 
 Away from the keyboard, I'm an Ironman 70.3 finisher.
+
+## Security advisories
+
+- [GHSA-fpqm-8fpf-p73h](https://github.com/pjsip/pjproject/security/advisories/GHSA-fpqm-8fpf-p73h) — PJSIP remote assertion failure on session refresh after a failed early SDP negotiation. Moderate, CWE-617, affects versions <= 2.18. Credited reporter: Steven.
